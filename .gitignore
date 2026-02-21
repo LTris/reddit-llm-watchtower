@@ -36,3 +36,4 @@ Thumbs.db
 .vscode/
 .idea/items.jsonl
 dist/
+items.jsonl
