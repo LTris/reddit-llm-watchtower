@@ -1,0 +1,38 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+.reddit_token_cache.json
+.main_v6_last_run.json
+
+# Output artifacts
+dc_digest_output/
+items_*.jsonl
+items_daily.json
+top_items.jsonl
+digest_*.txt
+
+# Temporary / probe scripts
+.tmp_*
+
+# Python cache / virtual env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/items.jsonl
+dist/
